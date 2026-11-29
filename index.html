@@ -14,7 +14,20 @@
 :root{--purple:#8b5cf6;--deep:#4c1d95;--text:#31204c}
 html{scroll-behavior:smooth}
 body{font-family:Vazirmatn,sans-serif;color:var(--text);background:linear-gradient(135deg,#f8f5ff,#eee6ff);overflow-x:hidden;transition:background .7s}
-.hero{min-height:520px;display:flex;align-items:center;justify-content:center;text-align:center;padding:65px 20px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(125deg,rgba(24,8,50,.9),rgba(103,45,175,.78),rgba(151,90,233,.66)),url("/mohamadsite/img/head.png") center/cover;
+.hero{
+min-height:520px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:65px 20px;
+position:relative;
+isolation:isolate;
+overflow:hidden;
+background:
+linear-gradient(125deg,rgba(24,8,50,.9),rgba(103,45,175,.78),rgba(151,90,233,.66)),
+url("/mohamadsite/img/head.png") center/cover;
+}
 .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(85px);z-index:-1;animation:heroGlow 8s ease-in-out infinite alternate}
 .hero:before{width:370px;height:370px;background:#d68aff;top:-150px;right:-90px}
 .hero:after{width:320px;height:320px;background:#5e35d5;bottom:-130px;left:-90px;animation-delay:-3s}
